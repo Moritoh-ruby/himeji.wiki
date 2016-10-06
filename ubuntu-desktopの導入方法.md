@@ -34,3 +34,6 @@ sudo passwd ubuntu
 System Settings -> Software & Updates -> Updatesタブ  
 一番下の"Notify me a new ubuntu version”をNeverに変更
 ```
+
+---
+markdownがうまく掛けてなくて項番がおかしいですが、一旦公開します...
