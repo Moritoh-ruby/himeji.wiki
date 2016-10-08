@@ -16,7 +16,7 @@ vagrant snapshot push
 ```
 1. vagrant ssh接続してubuntu内で以下を実行（30分〜かかります）  
 ```
-apt-get ubuntu-desktop  
+sudo apt-get install ubuntu-desktop
 ```  
 終わったらexitしてvagrantのubuntuから抜ける  
 ※今後はGUIが欲しいときはVirtualBoxから起動します。vagrantコマンドも引き続き使えます。  
