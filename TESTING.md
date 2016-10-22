@@ -2,6 +2,8 @@ MINITESTですが何をテスト対象にするかが問題で、そのテスト
 TEVITIもしっかりしております。
 kapybara selection team :OYACO,TEBITI(Mr.Higa),４代目RyuPitブラザーズ(Mr.Higa) 
 （参考資料）
+http://ruby.studio-kingdom.com/rails/guides/testing
+
 OYACO　WIKIからコピペ
 http://railsdoc.com/test
 http://www.buildinsider.net/enterprise/jenkins/002
